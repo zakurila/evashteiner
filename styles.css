@@ -525,7 +525,7 @@ margin: 0 0 3vw 0;
 }
 
 .zarya img {
-  max-width: 80%;
+  max-width: 80vw;
   margin: 15px auto;
 }
 
@@ -816,7 +816,7 @@ max-width: 100%;
 }
 
 @media screen and (max-width: 400px) {
-  
+
 .zarya img {
   width: 100%;
   max-width: 100%;
