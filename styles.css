@@ -519,16 +519,17 @@ margin: 0 0 3vw 0;
   line-height: 1;
 }
 
-.zarya  {
+.zarya {
   display: flex;
   flex-wrap: wrap;
+  width: 80vw;
+  margin: 0 auto;
 }
 
 .zarya img {
-  width: 80vw;
+  width: 100%;
   margin: 15px auto;
 }
-
 
 
 /* Photogallery */
@@ -815,12 +816,18 @@ max-width: 100%;
   margin-top: 20px;
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 500px) {
 
-.zarya img {
+.zarya {
   width: 100%;
   max-width: 100%;
-  margin: 10px auto;
+  margin: 10px 0;
+}
+
+.zarya img {
+  width: 100vw;
+  max-width: 100%;
+  margin: 10px 0;
 }
 }
 
