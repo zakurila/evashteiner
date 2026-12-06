@@ -519,6 +519,17 @@ margin: 0 0 3vw 0;
   line-height: 1;
 }
 
+.zarya  {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.zarya img {
+  max-width: 80%;
+  margin: 15px auto;
+}
+
+
 
 /* Photogallery */
 
@@ -802,6 +813,15 @@ max-width: 100%;
   justify-content: left;
   gap: 2vw;
   margin-top: 20px;
+}
+
+@media screen and (max-width: 400px) {
+  
+.zarya img {
+  width: 100%;
+  max-width: 100%;
+  margin: 10px auto;
+}
 }
 
 /* Mobile */
@@ -1254,7 +1274,6 @@ p {
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
-
 
 
 
